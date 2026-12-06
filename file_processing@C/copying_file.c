@@ -1,7 +1,7 @@
 #include<stdio.h>
 int main(){
     FILE *fp,*fc;
-    fp=fopen("data.txt", "w");
+    fp=fopen("lal.txt", "w");
     if (fp == NULL) {
         perror("data.txt");
         return 1;
@@ -13,7 +13,7 @@ int main(){
         }
     }
     fclose(fp);
-    fp=fopen("data.txt","r");
+    fp=fopen("lal.txt","r");
     fc=fopen("copy_data.txt","w");
     if(fp==NULL||fc==NULL){
         perror("Error in Opening!");
@@ -37,7 +37,7 @@ int main(){
         printf("%s",line);
     }
     fclose(fc);
-    remove("data.txt");
+    remove("lal.txt");
     remove("copy_data.txt");
     return 0;
 }
