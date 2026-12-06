@@ -21,8 +21,14 @@ int main(){
     printf("\n");
     return 0;
 }
-char segmentarray[10][40]={"\u203E|\n |\n\u203E\u203E\u203E\n"," __\n   |\n|\u203E\u203E  \n \u203E\u203E\n",
-                            "\u203E\u203E|\n\u203E\u203E|\n\u203E\u203E\n"};
+int calls=0;
+char segmentarray[10][40]={"s\ts\ts\t","s\ts\ts\t","s\ts\ts\t"};
 void display(int n){
-    printf("%s",segmentarray[n-1]);
+    calls++;
+    int i=n-1;
+    for(int j=0;segmentarray[i][j]!='\0';j++){
+        printf("\033[%d;%dH",j+1;j*calls);
+        putchar(segmentarray[i][j]);
+    }
+    
 }
